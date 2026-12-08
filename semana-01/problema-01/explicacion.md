@@ -35,9 +35,9 @@ Se usa ventana deslizante con dos punteros (`left` y `right`) y un `Map` (`lastS
 Revisar `lastSeen.get(char) >= left` antes de mover `left` evita que un carácter repetido fuera de la ventana activa haga retroceder el inicio del rango.
 
 ## 8. Evidencia y trazabilidad
-- **Capturas:** `evidencias/accepted.png` y `evidencias/usuario-o-envio.png`
-- **URL del envío Accepted:** no disponible
-- **SHA del commit:** [completar tras el commit]
-- **Enlace permanente del commit:** [completar tras el push]
+- **Capturas:** `evidencias/Accepted - Problema1.png` y `evidencias/Identificador - Problema1.png`
+- **URL del envío Accepted:** https://leetcode.com/submissions/detail/2210405739/
+- **SHA del commit:** `84b7c49`
+- **Enlace permanente del commit:** https://github.com/<tu-usuario>/algorithm-challenge/commit/84b7c49
 - **Fecha y hora del Accepted (UTC-6):** 2026-12-05 20:28
 - **Fecha y hora del commit (UTC-6):** 2026-12-05

@@ -39,9 +39,9 @@ Elegí una cola FIFO porque garantiza procesar todos los nodos de profundidad $d
 Fijar `levelSize = queue.length` al inicio de cada iteración separa con precisión cada nivel del árbol sin necesidad de almacenar pares `[nodo, nivel]` en la cola.
 
 ## 8. Evidencia y trazabilidad
-- **Capturas:** `evidencias/accepted.png` y `evidencias/usuario-o-envio.png`
-- **URL del envío Accepted:** https://leetcode.com/problems/binary-tree-level-order-traversal/submissions/2211935732/
-- **SHA del commit:** [completar tras el commit]
-- **Enlace permanente del commit:** [completar tras el push]
+- **Capturas:** `evidencias/Accepted - Problema10.png` y `evidencias/Identificador - Problema10.png`
+- **URL del envío Accepted:** https://leetcode.com/submissions/detail/2211935732/
+- **SHA del commit:** `75578fb`
+- **Enlace permanente del commit:** https://github.com/<tu-usuario>/algorithm-challenge/commit/75578fb
 - **Fecha y hora del Accepted (UTC-6):** 2026-12-07 21:21
 - **Fecha y hora del commit (UTC-6):** 2026-12-07

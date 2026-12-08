@@ -37,9 +37,9 @@ Se combina **ordenamiento por inicio** con un recorrido lineal acumulando interv
 Ordenar por el inicio permite que cualquier intervalo que se traslape con el grupo actual aparezca contiguo, reduciendo la fusión a una sola pasada lineal.
 
 ## 8. Evidencia y trazabilidad
-- **Capturas:** `evidencias/accepted.png` y `evidencias/usuario-o-envio.png`
-- **URL del envío Accepted:** https://leetcode.com/problems/merge-intervals/submissions/2210600944/
-- **SHA del commit:** [completar tras el commit]
-- **Enlace permanente del commit:** [completar tras el push]
+- **Capturas:** `evidencias/Accepted - Problema5.png` y `evidencias/Identificador - Problema5.png`
+- **URL del envío Accepted:** https://leetcode.com/submissions/detail/2210600944/
+- **SHA del commit:** `45eefcd`
+- **Enlace permanente del commit:** https://github.com/<tu-usuario>/algorithm-challenge/commit/45eefcd
 - **Fecha y hora del Accepted (UTC-6):** 2026-12-06 01:05
 - **Fecha y hora del commit (UTC-6):** 2026-12-06

@@ -38,9 +38,9 @@ No se requieren estructuras auxiliares; la monotonicidad de la función de tiemp
 Identificar que el espacio de velocidades tiene comportamiento monótono permite reemplazar una búsqueda lineal de velocidades por búsqueda binaria, reduciendo drásticamente el tiempo cuando las pilas son muy grandes.
 
 ## 8. Evidencia y trazabilidad
-- **Capturas:** `evidencias/accepted.png` y `evidencias/usuario-o-envio.png`
-- **URL del envío Accepted:** https://leetcode.com/problems/koko-eating-bananas/submissions/2211918183/
-- **SHA del commit:** [completar tras el commit]
-- **Enlace permanente del commit:** [completar tras el push]
+- **Capturas:** `evidencias/Accepted - Problema9.png` y `evidencias/Identificador - Problema9.png`
+- **URL del envío Accepted:** https://leetcode.com/submissions/detail/2211918183/
+- **SHA del commit:** `6c2f6f5`
+- **Enlace permanente del commit:** https://github.com/<tu-usuario>/algorithm-challenge/commit/6c2f6f5
 - **Fecha y hora del Accepted (UTC-6):** 2026-12-07 20:37
 - **Fecha y hora del commit (UTC-6):** 2026-12-07

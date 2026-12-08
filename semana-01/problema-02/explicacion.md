@@ -37,9 +37,9 @@ No se usan estructuras auxiliares grandes; solo variables escalares para puntero
 Mover siempre el puntero de menor altura descarta de forma segura pares que no pueden mejorar el área actual y permite resolver el problema en tiempo lineal en lugar de revisar todos los pares en $O(n^2)$.
 
 ## 8. Evidencia y trazabilidad
-- **Capturas:** `evidencias/accepted.png` y `evidencias/usuario-o-envio.png`
-- **URL del envío Accepted:** no disponible
-- **SHA del commit:** [completar tras el commit]
-- **Enlace permanente del commit:** [completar tras el push]
+- **Capturas:** `evidencias/Accepted - Problema2.png` y `evidencias/Identificador - Problema2.png`
+- **URL del envío Accepted:** https://leetcode.com/submissions/detail/2210539631/
+- **SHA del commit:** `18fe8d2`
+- **Enlace permanente del commit:** https://github.com/<tu-usuario>/algorithm-challenge/commit/18fe8d2
 - **Fecha y hora del Accepted (UTC-6):** 2026-12-05 23:11
 - **Fecha y hora del commit (UTC-6):** 2026-12-05

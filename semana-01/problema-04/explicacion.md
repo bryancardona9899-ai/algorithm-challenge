@@ -38,9 +38,9 @@ Elegí `Map` porque asocia de forma directa cada clave ordenada con su grupo de 
 Normalizar cada palabra ordenando sus letras crea una firma única por grupo de anagramas, evitando comparaciones carácter por carácter entre pares de palabras.
 
 ## 8. Evidencia y trazabilidad
-- **Capturas:** `evidencias/accepted.png` y `evidencias/usuario-o-envio.png`
-- **URL del envío Accepted:** https://leetcode.com/problems/group-anagrams/submissions/2210584909/
-- **SHA del commit:** [completar tras el commit]
-- **Enlace permanente del commit:** [completar tras el push]
+- **Capturas:** `evidencias/Accepted - Problema4.png` y `evidencias/Identificador - Problema4.png`
+- **URL del envío Accepted:** https://leetcode.com/submissions/detail/2210584909/
+- **SHA del commit:** `f3ac168`
+- **Enlace permanente del commit:** https://github.com/<tu-usuario>/algorithm-challenge/commit/f3ac168
 - **Fecha y hora del Accepted (UTC-6):** 2026-12-06 00:36
 - **Fecha y hora del commit (UTC-6):** 2026-12-06

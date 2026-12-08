@@ -37,9 +37,9 @@ Al reutilizar `answer` para almacenar primero los prefijos y luego multiplicarlo
 Descomponer el producto excepto el índice actual en el producto de la izquierda por el producto de la derecha resuelve tanto la prohibición de dividir como la presencia de ceros en dos pasadas limpias.
 
 ## 8. Evidencia y trazabilidad
-- **Capturas:** `evidencias/accepted.png` y `evidencias/usuario-o-envio.png`
-- **URL del envío Accepted:** no disponible
-- **SHA del commit:** [completar tras el commit]
-- **Enlace permanente del commit:** [completar tras el push]
+- **Capturas:** `evidencias/Accepted - Problema6.png` y `evidencias/Identificador - Problema 6.png`
+- **URL del envío Accepted:** https://leetcode.com/submissions/detail/2211042815/
+- **SHA del commit:** `8df47df`
+- **Enlace permanente del commit:** https://github.com/<tu-usuario>/algorithm-challenge/commit/8df47df
 - **Fecha y hora del Accepted (UTC-6):** 2026-12-06 14:48
 - **Fecha y hora del commit (UTC-6):** 2026-12-06

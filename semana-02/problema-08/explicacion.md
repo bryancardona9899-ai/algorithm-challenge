@@ -37,9 +37,9 @@ Elegí una pila porque permite resolver en orden inverso todos los días previos
 Guardar índices en una pila monótona convierte la búsqueda del "siguiente elemento mayor" de $O(n^2)$ a $O(n)$ al procesar cada día pendiente una sola vez.
 
 ## 8. Evidencia y trazabilidad
-- **Capturas:** `evidencias/accepted.png` y `evidencias/usuario-o-envio.png`
-- **URL del envío Accepted:** https://leetcode.com/problems/daily-temperatures/submissions/2211198393/
-- **SHA del commit:** [completar tras el commit]
-- **Enlace permanente del commit:** [completar tras el push]
+- **Capturas:** `evidencias/Accepted - Problem8.png` y `evidencias/Identificador - Problema8.png`
+- **URL del envío Accepted:** https://leetcode.com/submissions/detail/2211198393/
+- **SHA del commit:** `d42f970`
+- **Enlace permanente del commit:** https://github.com/<tu-usuario>/algorithm-challenge/commit/d42f970
 - **Fecha y hora del Accepted (UTC-6):** 2026-12-06 23:07
 - **Fecha y hora del commit (UTC-6):** 2026-12-06

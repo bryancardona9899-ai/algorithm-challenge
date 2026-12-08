@@ -37,9 +37,9 @@ Elegí cubetas indexadas por frecuencia porque ninguna frecuencia puede exceder 
 Acotar la frecuencia máxima a `nums.length` permite usar un arreglo de cubetas para obtener los `k` elementos más frecuentes en tiempo lineal.
 
 ## 8. Evidencia y trazabilidad
-- **Capturas:** `evidencias/accepted.png` y `evidencias/usuario-o-envio.png`
-- **URL del envío Accepted:** no disponible
-- **SHA del commit:** [completar tras el commit]
-- **Enlace permanente del commit:** [completar tras el push]
+- **Capturas:** `evidencias/Accepted - Problema7.png` y `evidencias/Identificador - Problema7.png`
+- **URL del envío Accepted:** https://leetcode.com/submissions/detail/2211170479
+- **SHA del commit:** `e1cedc7`
+- **Enlace permanente del commit:** https://github.com/<tu-usuario>/algorithm-challenge/commit/e1cedc7
 - **Fecha y hora del Accepted (UTC-6):** 2026-12-06 22:21
 - **Fecha y hora del commit (UTC-6):** 2026-12-06

@@ -38,9 +38,9 @@ Se combina **ordenamiento ascendente** con la técnica de **dos punteros**:
 Ordenar previamente el arreglo simplifica tanto la búsqueda en $O(n)$ con dos punteros como el descarte inmediato de elementos duplicados sin depender de estructuras extra para filtrar repeticiones.
 
 ## 8. Evidencia y trazabilidad
-- **Capturas:** `evidencias/accepted.png` y `evidencias/usuario-o-envio.png`
-- **URL del envío Accepted:** no disponible
-- **SHA del commit:** [completar tras el commit]
-- **Enlace permanente del commit:** [completar tras el push]
+- **Capturas:** `evidencias/Accepted - Problema3.png` y `evidencias/Identificador - Problema3.png`
+- **URL del envío Accepted:** https://leetcode.com/submissions/detail/2210559479/
+- **SHA del commit:** `8ea58b1`
+- **Enlace permanente del commit:** https://github.com/<tu-usuario>/algorithm-challenge/commit/8ea58b1
 - **Fecha y hora del Accepted (UTC-6):** 2026-12-05 23:50
 - **Fecha y hora del commit (UTC-6):** 2026-12-06
